@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Имя Фамилия — веб-разработчик и дизайнер</title>
+  <meta name="description" content="Портфолио веб-разработчика и дизайнера: действующие проекты и примерные работы.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="logo" href="#top">
+      <span class="logo-mark">ИФ</span>
+      <span class="logo-text">Имя Фамилия</span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span>
+      <span class="sr-only">Открыть меню</span>
+    </button>
+
+    <nav class="nav" id="main-nav" aria-label="Главное меню">
+      <a href="#projects">Проекты</a>
+      <a href="#works">Работы</a>
+      <a href="#about">Обо мне</a>
+      <a class="nav-cta" href="#contact">Связаться</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot"></span> Открыт к новым проектам</p>
+          <h1>
+            Сайты, которые<br>
+            <em>выглядят</em> и <em>работают</em>.
+          </h1>
+          <p class="lead">
+            Я веб-разработчик и дизайнер. Делаю интерфейсы, лендинги и
+            продукты под ключ — от первой идеи до запуска и поддержки.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Действующие проекты</a>
+            <a class="btn btn-ghost" href="#works">Примерные работы</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-card-inner">
+            <div class="code-lines" aria-hidden="true">
+              <span style="--w:72%"></span>
+              <span style="--w:48%"></span>
+              <span style="--w:86%"></span>
+              <span style="--w:60%"></span>
+              <span style="--w:38%"></span>
+            </div>
+            <div class="hero-stats">
+              <div><strong>6+</strong><span>лет опыта</span></div>
+              <div><strong>40+</strong><span>проектов</span></div>
+              <div><strong>12</strong><span>в работе</span></div>
+            </div>
+          </div>
+          <p class="hero-card-note">Дизайн · Фронтенд · Поддержка</p>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Figma</span><span>·</span><span>TypeScript</span><span>·</span>
+          <span>React</span><span>·</span><span>Node.js</span><span>·</span>
+          <span>Дизайн-системы</span><span>·</span><span>Анимация</span><span>·</span>
+          <span>Доступность</span><span>·</span>
+          <span>Figma</span><span>·</span><span>TypeScript</span><span>·</span>
+          <span>React</span><span>·</span><span>Node.js</span><span>·</span>
+          <span>Дизайн-системы</span><span>·</span><span>Анимация</span><span>·</span>
+          <span>Доступность</span><span>·</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ДЕЙСТВУЮЩИЕ ПРОЕКТЫ -->
+    <section class="section section-projects" id="projects">
+      <div class="section-head">
+        <p class="eyebrow">01 — Сейчас в работе</p>
+        <h2>Действующие проекты</h2>
+        <p class="section-sub">
+          Продукты, которые живут и развиваются прямо сейчас. Можно открыть,
+          потрогать и посмотреть, как они работают.
+        </p>
+      </div>
+
+      <ul class="project-list">
+        <li class="project-row" data-status="live">
+          <a class="project-link" href="#" aria-label="Открыть проект Норд — интернет-магазин">
+            <span class="project-index">01</span>
+            <span class="project-main">
+              <span class="project-name">Норд</span>
+              <span class="project-desc">Интернет-магазин северной одежды: каталог, корзина, оплата</span>
+            </span>
+            <span class="project-tags">
+              <span class="tag">Дизайн</span>
+              <span class="tag">React</span>
+            </span>
+            <span class="status status-live">В работе</span>
+            <span class="project-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+
+        <li class="project-row" data-status="live">
+          <a class="project-link" href="#" aria-label="Открыть проект Смена — сервис записи">
+            <span class="project-index">02</span>
+            <span class="project-main">
+              <span class="project-name">Смена</span>
+              <span class="project-desc">Сервис записи для сети барбершопов: календарь и кабинеты</span>
+            </span>
+            <span class="project-tags">
+              <span class="tag">Next.js</span>
+              <span class="tag">API</span>
+            </span>
+            <span class="status status-live">Развивается</span>
+            <span class="project-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+
+        <li class="project-row" data-status="live">
+          <a class="project-link" href="#" aria-label="Открыть проект Ясно — медиа о городе">
+            <span class="project-index">03</span>
+            <span class="project-main">
+              <span class="project-name">Ясно</span>
+              <span class="project-desc">Медиа о городской среде: редакция, статьи, подписка</span>
+            </span>
+            <span class="project-tags">
+              <span class="tag">Дизайн</span>
+              <span class="tag">CMS</span>
+            </span>
+            <span class="status status-live">Поддержка</span>
+            <span class="project-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+
+        <li class="project-row" data-status="soon">
+          <a class="project-link" href="#" aria-label="Открыть проект Сборка — дизайн-система">
+            <span class="project-index">04</span>
+            <span class="project-main">
+              <span class="project-name">Сборка</span>
+              <span class="project-desc">Дизайн-система и библиотека компонентов для продуктовой команды</span>
+            </span>
+            <span class="project-tags">
+              <span class="tag">Дизайн-система</span>
+              <span class="tag">Storybook</span>
+            </span>
+            <span class="status status-soon">Скоро</span>
+            <span class="project-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+      </ul>
+
+      <p class="list-note">Подставьте свои ссылки в атрибуты <code>href</code>.</p>
+    </section>
+
+    <!-- ПРИМЕРНЫЕ РАБОТЫ -->
+    <section class="section section-works" id="works">
+      <div class="section-head">
+        <p class="eyebrow">02 — Избранное</p>
+        <h2>Примерные работы</h2>
+        <p class="section-sub">
+          Выбранные концепции и проекты для клиентов. Показывают подход:
+          структура, типографика, аккуратная сетка.
+        </p>
+      </div>
+
+      <div class="works-grid">
+        <article class="work-card work-card--wide">
+          <a class="work-media work-media--1" href="#" aria-hidden="true" tabindex="-1">
+            <span class="mock mock-browser">
+              <span class="mock-bar"></span>
+              <span class="mock-hero"></span>
+              <span class="mock-row"></span>
+            </span>
+          </a>
+          <div class="work-body">
+            <div class="work-meta"><span>Лендинг</span><span>2026</span></div>
+            <h3><a href="#">Курс по фотографии</a></h3>
+            <p>Одностраничник с расписанием, программой и оплатой.</p>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <a class="work-media work-media--2" href="#" aria-hidden="true" tabindex="-1">
+            <span class="mock mock-poster">
+              <span class="mock-circle"></span>
+              <span class="mock-line"></span>
+              <span class="mock-line short"></span>
+            </span>
+          </a>
+          <div class="work-body">
+            <div class="work-meta"><span>Брендинг</span><span>2025</span></div>
+            <h3><a href="#">Кофейня «Тёплый»</a></h3>
+            <p>Логотип, меню, вывеска и сайт-визитка.</p>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <a class="work-media work-media--3" href="#" aria-hidden="true" tabindex="-1">
+            <span class="mock mock-dashboard">
+              <span class="mock-side"></span>
+              <span class="mock-chart">
+                <i style="--h:40%"></i><i style="--h:70%"></i>
+                <i style="--h:55%"></i><i style="--h:90%"></i>
+                <i style="--h:65%"></i>
+              </span>
+            </span>
+          </a>
+          <div class="work-body">
+            <div class="work-meta"><span>Веб-приложение</span><span>2025</span></div>
+            <h3><a href="#">Админка для склада</a></h3>
+            <p>Таблицы, фильтры и отчёты для 40 сотрудников.</p>
+          </div>
+        </article>
+
+        <article class="work-card work-card--wide">
+          <a class="work-media work-media--4" href="#" aria-hidden="true" tabindex="-1">
+            <span class="mock mock-editorial">
+              <span class="mock-title">Aa</span>
+              <span class="mock-columns">
+                <i></i><i></i><i></i>
+              </span>
+            </span>
+          </a>
+          <div class="work-body">
+            <div class="work-meta"><span>Сайт</span><span>2024</span></div>
+            <h3><a href="#">Студия архитектуры</a></h3>
+            <p>Портфолио с крупными фото и медленными переходами.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- О СЕБЕ -->
+    <section class="section section-about" id="about">
+      <div class="about-grid">
+        <div>
+          <p class="eyebrow">03 — Обо мне</p>
+          <h2>Дизайн и код<br>в одних руках.</h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            Шесть лет делаю сайты: сначала макет, потом вёрстка, потом логика.
+            Мне важно, чтобы интерфейс был понятным, быстрым и доступным.
+          </p>
+          <p>
+            Работаю с небольшими командами и напрямую с клиентами. Веду проект
+            от брифа до релиза, а после — поддерживаю и развиваю.
+          </p>
+
+          <ul class="skills">
+            <li><span>01</span> Дизайн интерфейсов и прототипы</li>
+            <li><span>02</span> Фронтенд: HTML, CSS, TypeScript</li>
+            <li><span>03</span> Бэкенд и API на Node.js</li>
+            <li><span>04</span> Производительность и доступность</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <section class="section section-contact" id="contact">
+      <div class="contact-card">
+        <p class="eyebrow">04 — Контакты</p>
+        <h2>Расскажите о задаче.</h2>
+        <p class="section-sub">
+          Отвечу в течение рабочего дня. Можно коротко: сроки, цель и что уже есть.
+        </p>
+        <a class="contact-mail" href="mailto:hello@example.com">hello@example.com</a>
+        <div class="contact-links">
+          <a href="#">Telegram</a>
+          <a href="#">GitHub</a>
+          <a href="#">Behance</a>
+          <a href="#">Резюме</a>
+        </div>
+      </div>
+      <footer class="site-footer">
+        <span>© 2026 Имя Фамилия</span>
+        <span>Сделано вручную · HTML, CSS, JS</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
